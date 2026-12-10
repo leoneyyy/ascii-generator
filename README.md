@@ -58,10 +58,3 @@ Die ASCII-Art erscheint im Terminal. Ist das Bild zu breit, das Terminal-Fenster
 - [ ] Web-Oberfläche mit Streamlit (Upload, Regler, Download)
 - [ ] VHS-/Retro-Look
 
-## Was ich dabei gelernt habe
-
-- Bilder als Arrays: NumPy speichert `(Höhe, Breite)`, Pillow arbeitet mit `(Breite, Höhe)`
-- Werte von einem Bereich in einen anderen umrechnen (teilen und malnehmen statt Modulo)
-- `int()` schneidet ab, `round()` rundet, und das macht einen sichtbaren Unterschied
-- Verschachtelte Schleifen und Einrückung in Python
-- `.gitignore`, damit Test- und Ausgabebilder nicht im Repo landen
