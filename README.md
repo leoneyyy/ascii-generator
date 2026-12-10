@@ -58,3 +58,7 @@ Die ASCII-Art erscheint im Terminal. Ist das Bild zu breit, das Terminal-Fenster
 - [ ] Web-Oberfläche mit Streamlit (Upload, Regler, Download)
 - [ ] VHS-/Retro-Look
 
+## Lizenz
+ 
+[MIT](LICENSE) © 2026 Leon Schlender
+
