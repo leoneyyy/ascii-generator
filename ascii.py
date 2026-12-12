@@ -1,7 +1,7 @@
 from PIL import Image
 import numpy as np
 
-img = Image.open("test.png")
+img = Image.open("test.jpg")
 
 orgBreite, orgHoehe = img.size
 print(img.size)
@@ -20,14 +20,12 @@ grau.save("ausgabe.png")
 arr = np.array(grau)
 
 hoehe,breite = arr.shape
+indizes = np.round(arr /255 * 9).astype(int)
 
 zeichen = " .:-=+*#%@"
-for zeile in range(hoehe):
-        text = ""
-        for spalte in range(breite):
-            h = arr[zeile][spalte] / 255
-            index = round(h * 9) 
-            text = text + zeichen[index]
-        print(text)
+zeichen_array = np.array(list(zeichen))
+bild = zeichen_array[indizes]
+for zeile in bild:
+    print("".join(zeile))
     
 
