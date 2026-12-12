@@ -52,7 +52,7 @@ Die ASCII-Art erscheint im Terminal. Ist das Bild zu breit, das Terminal-Fenster
 ## Geplant
 
 - [x] Umrechnung mit NumPy statt Schleifen (schneller)
-- [ ] Farbige ASCII-Art
+- [x] Farbige ASCII-Art
 - [x] Ergebnis als Bild speichern statt nur im Terminal
 - [ ] Videos Frame für Frame umwandeln (OpenCV)
 - [ ] Web-Oberfläche mit Streamlit (Upload, Regler, Download)
