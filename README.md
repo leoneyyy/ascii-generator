@@ -51,7 +51,7 @@ Die ASCII-Art erscheint im Terminal. Ist das Bild zu breit, das Terminal-Fenster
 
 ## Geplant
 
-- [ ] Umrechnung mit NumPy statt Schleifen (schneller)
+- [✓] Umrechnung mit NumPy statt Schleifen (schneller)
 - [ ] Farbige ASCII-Art
 - [ ] Ergebnis als Bild speichern statt nur im Terminal
 - [ ] Videos Frame für Frame umwandeln (OpenCV)
